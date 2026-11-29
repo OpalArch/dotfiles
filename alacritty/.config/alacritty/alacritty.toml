@@ -2,6 +2,7 @@
 bindings = [
   { key = "V", mods = "Control", action = "Paste" },
   { key = "C", mods = "Control", mode = "~Vi", action = "Copy" },
+  { key = "C", mods = "Alt", mode = "~Vi", chars = "\u0003" },
 ]
 
 [font]
