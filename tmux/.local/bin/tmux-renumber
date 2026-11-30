@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+mapfile -t sessions < <(tmux list-sessions -F '#{session_name}' 2>/dev/null || true)
+
+if [ "${#sessions[@]}" -eq 0 ]; then
+  exit 0
+fi
+
+# Pass 1: assign unique temporary names
+for i in "${!sessions[@]}"; do
+  tmux rename-session -t "${sessions[$i]}" "__renumber_tmp_${i}_$$"
+done
+
+# Pass 2: assign continuous names starting at 1
+for i in "${!sessions[@]}"; do
+  target=$((i + 1))
+  tmux rename-session -t "__renumber_tmp_${i}_$$" "$target"
+done
