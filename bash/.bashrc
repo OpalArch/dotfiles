@@ -24,6 +24,8 @@ if [ -d ~/.bashrc.d ]; then
 fi
 unset rc
 
+export SUDO_EDITOR=nano
+
 alias ls="eza --icons --group-directories-first"
 
 eval "$(starship init bash)"
