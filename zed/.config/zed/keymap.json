@@ -28,6 +28,8 @@
     "context": "Terminal",
     "bindings": {
       "ctrl-v": "terminal::Paste",
+      "ctrl-pageup": ["terminal::SendKeystroke", "ctrl-pageup"],
+      "ctrl-pagedown": ["terminal::SendKeystroke", "ctrl-pagedown"],
     },
   },
 ]
