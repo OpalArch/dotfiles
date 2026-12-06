@@ -268,7 +268,7 @@ layout {
         // bottom 64
     }
 
-    background-color "transparent"
+    background-color "#22222288"
 }
 
 window-rule {
@@ -388,7 +388,7 @@ window-rule {
     geometry-corner-radius 12
     clip-to-geometry true
 
-    opacity 0.95
+    opacity 0.90
     draw-border-with-background false
     background-effect {
         blur true
