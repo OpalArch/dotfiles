@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+
+R='\033[0m'
+B='\033[1m'
+I='\033[3m'
+BI='\033[1;3m'
+U='\033[4m'
+S='\033[9m'
+
+echo "=== FONT STYLES ==="
+printf "${R}Regular:      The quick brown fox jumps over the lazy dog 0123456789${R}\n"
+printf "${B}Bold:         The quick brown fox jumps over the lazy dog 0123456789${R}\n"
+printf "${I}Italic:       The quick brown fox jumps over the lazy dog 0123456789${R}\n"
+printf "${BI}Bold+Italic:  The quick brown fox jumps over the lazy dog 0123456789${R}\n"
+printf "${U}Underline:    The quick brown fox jumps over the lazy dog 0123456789${R}\n"
+printf "${S}Strikethrough:The quick brown fox jumps over the lazy dog 0123456789${R}\n"
+
+echo -e "\n=== LOOKALIKES & AMBIGUITY ==="
+printf "0 O o  1 l I i |  2 Z  5 S  8 B  9 g q  rn m  vv w  cl d\n"
+printf "${I}Italic lookalikes: 0 O o  1 l I i |  a α  v ν  w ω  f ƒ  g ɡ${R}\n"
+
+echo -e "\n=== PROGRAMMING LIGATURES ==="
+printf "!= == === !==  => -> <-> <~ ~>  <= >=  ++ -- ** ///  :: :::  && ||  << >>  |> <|\n"
+
+echo -e "\n=== BOX DRAWING & BLOCKS ==="
+printf "┌─┬─┐  ╔═╦═╗  ╭─┬─╮  │ ┃ ║  ░ ▒ ▓ █  ▀ ▄ ▌ ▐  ■ □ ▪ ▫ ● ○ ◆ ◇\n"
+printf "├─┼─┤  ╠═╬═╣  ├─┼─┤  ┼ ╂ ╬  ▁ ▂ ▃ ▄ ▅ ▆ ▇ █  ▲ ▼ ◀ ▶ ★ ☆ ⚑ ⚐\n"
+printf "└─┴─┘  ╚═╩═╝  ╰─┴─╯  ─ ━ ═  ▏ ▎ ▍ ▌ ▋ ▊ ▉ █  ← ↑ → ↓ ↔ ↕ ⇄ ⇅\n"
+
+echo -e "\n=== NERD FONT / SYMBOLS / EMOJI ==="
+printf "Math/Greek:  α β γ δ ε θ λ μ π σ φ ψ ω  ∑ ∏ ∫ √ ∞ ≈ ≠ ≤ ≥ ∈ ∉ ∩ ∪\n"
+printf "Nerd/Power:  \ue0b0 \ue0b1 \ue0b2 \ue0b3  \uf07b \uf07c \uf120 \uf121 \uf413 \ue725 \uf0e7\n"
+printf "Emoji/Width: 😀 🎉 🚀 🦀 🐍 ⚙️ 🔒 ⚠️ ✅ ❌  🇯🇵 👩‍💻 👍🏽\n"
