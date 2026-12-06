@@ -19,15 +19,12 @@
     },
   },
   {
-    "context": "Terminal && selection",
-    "bindings": {
-      "ctrl-c": "terminal::Copy",
-    },
-  },
-  {
     "context": "Terminal",
     "bindings": {
+      "ctrl-c": "terminal::Copy",
       "ctrl-v": "terminal::Paste",
+      "alt-c": ["terminal::SendKeystroke", "ctrl-c"],
+      "alt-backspace": ["terminal::SendText", "\u007f"],
       "ctrl-pageup": ["terminal::SendKeystroke", "ctrl-pageup"],
       "ctrl-pagedown": ["terminal::SendKeystroke", "ctrl-pagedown"],
     },
