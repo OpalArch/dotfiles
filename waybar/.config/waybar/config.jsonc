@@ -1,0 +1,48 @@
+{
+  // "layer": "top",
+  "height": 34,
+  "margin": "0 6 0 6",
+  "spacing": 12,
+  "blur": true,
+  // "exclusive": false,
+  // "passthrough": true,
+  "reload_style_on_change": true,
+  "modules-left": ["cpu", "memory", "temperature", "power-profiles-daemon"],
+  "modules-center": ["clock"],
+  "modules-right": ["battery"],
+  "cpu": {
+    "format": "{usage}% ",
+    "interval": 2,
+  },
+  "memory": {
+    "format": "{}% ",
+    "interval": 2,
+  },
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "tooltip": false,
+    "format-icons": {
+      "default": "",
+      "performance": "Prf ",
+      "balanced": "Bal ",
+      "power-saver": "Svr ",
+    },
+  },
+  "temperature": {
+    "thermal-zone": 7,
+    "tooltip-format": "CPU temp",
+    "critical-threshold": 80,
+    "format": "{temperatureC}°C {icon}",
+    "format-icons": ["󰉬", "", "󰉪"],
+  },
+  "clock": {
+    "format": "{:%a  %b %d  %I:%M %p}",
+    "tooltip-format": "<tt>{calendar}</tt>",
+  },
+  "battery": {
+    "format": " ✗",
+    "format-charging": "",
+    "tooltip-format": "{capacity}%",
+    "interval": 3,
+  },
+}
