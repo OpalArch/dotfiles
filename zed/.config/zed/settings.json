@@ -19,11 +19,7 @@
   },
   "preferred_line_length": 120,
   "soft_wrap": "bounded",
-  "tab_size": 2,
   "languages": {
-    "Kdl": {
-      "tab_size": 4,
-    },
     "XML": {
       "format_on_save": "off",
     },
