@@ -9,7 +9,7 @@
   "reload_style_on_change": true,
   "modules-left": ["cpu", "memory", "temperature", "power-profiles-daemon"],
   "modules-center": ["clock"],
-  "modules-right": ["wireplumber", "network", "battery"],
+  "modules-right": ["backlight", "wireplumber", "network", "battery"],
   "cpu": {
     "format": "{usage}% ",
     "interval": 2,
@@ -22,18 +22,19 @@
     "format": "{icon}",
     "tooltip": false,
     "format-icons": {
-      "default": "",
       "performance": "Prf ",
       "balanced": "Bal ",
       "power-saver": "Svr ",
     },
   },
   "temperature": {
-    "thermal-zone": 7,
+    "format": "{temperatureC}°C ",
+    "format-warning": "{temperatureC}°C ",
+    "format-critical": "{temperatureC}°C ",
     "tooltip-format": "CPU temp",
-    "critical-threshold": 80,
-    "format": "{temperatureC}°C {icon}",
-    "format-icons": ["󰉬", "", "󰉪"],
+    "thermal-zone": 7,
+    "warning-threshold": 50,
+    "critical-threshold": 75,
   },
 
   "clock": {
@@ -41,6 +42,12 @@
     "tooltip-format": "<tt>{calendar}</tt>",
   },
 
+  "backlight": {
+    "format": "{percent}% {icon}",
+    "format-icons": ["", "", "", "", "", "", "", "", ""],
+    "min-brightness": 1,
+    "tooltip": false,
+  },
   "wireplumber": {
     "states": {
       "no-volume": 0,
@@ -51,12 +58,14 @@
     "format-low-volume": " {volume}%",
     "format-high-volume": "  {volume}%",
     "format-muted": " ✗",
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
     "tooltip": false,
   },
   "network": {
     "format-wifi": "",
     "format-disconnected": "  ✗",
     "format-alt": "↑ {bandwidthUpBytes} ↓ {bandwidthDownBytes}",
+    "tooltip": false,
     "interval": 2,
   },
   "battery": {
