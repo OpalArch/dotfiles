@@ -268,7 +268,7 @@ layout {
         // bottom 64
     }
 
-    background-color "#22222288"
+    background-color "rgba(25, 17, 18, 0.5)"
 }
 
 window-rule {
