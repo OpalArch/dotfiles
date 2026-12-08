@@ -245,7 +245,7 @@ layout {
         softness 30
 
         // Spread expands the shadow.
-        spread 2
+        spread 5
 
         // Offset moves the shadow relative to the window.
         offset x=0 y=5
@@ -671,3 +671,5 @@ binds {
     // moving the mouse or pressing any other key.
     Mod+Shift+P { power-off-monitors; }
 }
+
+include optional=true "matugen-colors.kdl"

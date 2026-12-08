@@ -7,7 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "icon_theme": "Soft Charmed Icons",
+  "icon_theme": "Zed (Default)",
   "edit_predictions": {
     "button": false,
   },
@@ -66,9 +66,15 @@
     "show": "always",
   },
   "autosave": "on_window_change",
+  /*
   "theme": {
     "mode": "system",
     "light": "Dracula Light (Alucard",
     "dark": "Dracula Solid",
+  },*/
+  "theme": {
+    "mode": "system",
+    "light": "Matugen Light",
+    "dark": "Matugen Dark",
   },
 }
