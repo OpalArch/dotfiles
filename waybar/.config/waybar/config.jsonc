@@ -20,7 +20,7 @@
   },
   "power-profiles-daemon": {
     "format": "{icon}",
-    "tooltip": false,
+    "tooltip-format": "Power profile",
     "format-icons": {
       "performance": "Prf ",
       "balanced": "Bal ",
@@ -45,8 +45,8 @@
   "backlight": {
     "format": "{percent}% {icon}",
     "format-icons": ["", "", "", "", "", "", "", "", ""],
+    "tooltip-format": "Brightness",
     "min-brightness": 1,
-    "tooltip": false,
   },
   "wireplumber": {
     "states": {
@@ -58,20 +58,20 @@
     "format-low-volume": " {volume}%",
     "format-high-volume": "  {volume}%",
     "format-muted": " ✗",
+    "tooltip-format": "Audio",
     "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
-    "tooltip": false,
   },
   "network": {
     "format-wifi": "",
     "format-disconnected": "  ✗",
     "format-alt": "↑ {bandwidthUpBytes} ↓ {bandwidthDownBytes}",
-    "tooltip": false,
+    "tooltip-format": "Wi-Fi",
     "interval": 2,
   },
   "battery": {
     "format": " ✗",
     "format-charging": "",
-    "tooltip-format": "  {capacity}%",
+    "tooltip-format": "Battery: {capacity}%",
     "interval": 3,
   },
 }
