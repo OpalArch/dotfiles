@@ -1,0 +1,10 @@
+include=~/.config/mako/matugen-colors
+
+default-timeout=15000
+
+# STYLE
+font=monospace
+height=200
+padding=16
+border-size=4
+border-radius=24

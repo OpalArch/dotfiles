@@ -299,15 +299,6 @@ layer-rule {
     }
 }
 
-layer-rule {
-    match namespace="launcher"
-
-    background-effect {
-        blur true
-        xray false
-    }
-}
-
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
 
@@ -316,6 +307,14 @@ spawn-sh-at-startup "swaybg -i ~/'Pictures/wallpaper.png'"
 layer-rule {
     match namespace="^wallpaper$"
     place-within-backdrop true
+}
+
+layer-rule {
+    match namespace="^notifications$"
+    background-effect {
+        blur true
+        xray false
+    }
 }
 
 hotkey-overlay {
