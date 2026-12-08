@@ -9,7 +9,7 @@
   "reload_style_on_change": true,
   "modules-left": ["cpu", "memory", "temperature", "power-profiles-daemon"],
   "modules-center": ["clock"],
-  "modules-right": ["network", "battery"],
+  "modules-right": ["wireplumber", "network", "battery"],
   "cpu": {
     "format": "{usage}% ",
     "interval": 2,
@@ -41,6 +41,18 @@
     "tooltip-format": "<tt>{calendar}</tt>",
   },
 
+  "wireplumber": {
+    "states": {
+      "no-volume": 0,
+      "low-volume": 1,
+      "high-volume": 51,
+    },
+    "format-no-volume": " {volume}%",
+    "format-low-volume": " {volume}%",
+    "format-high-volume": "  {volume}%",
+    "format-muted": " ✗",
+    "tooltip": false,
+  },
   "network": {
     "format-wifi": "",
     "format-disconnected": "  ✗",

@@ -40,6 +40,10 @@ window#waybar {
     font-size: 20px;
 }
 
+#wireplumber.muted {
+    font-weight: 900;
+}
+
 #network.disconnected {
     font-weight: 900;
 }
