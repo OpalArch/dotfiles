@@ -8,8 +8,9 @@
 }
 
 window#waybar {
-    background-color: rgba(34, 34, 34, 0.2);
-    border: 2px solid #d4be98;
+    background-color: rgba(114, 51, 63, 0.2);
+    color: #ffd9dd;
+    border: 2px solid #ffd9dd;
     border-top: none;
     border-radius: 0px 0px 16px 16px;
     padding-left: 16px;

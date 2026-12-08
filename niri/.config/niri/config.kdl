@@ -203,8 +203,8 @@ layout {
         off
 
         width 4
-        active-color "#a3987cdd"
-        inactive-color "#a3987c33"
+        active-color "#9F8C8E"
+        inactive-color "#524345"
 
         // Color of the border around windows that request your attention.
         urgent-color "#fe1a67cc"
@@ -212,9 +212,9 @@ layout {
         // Gradients can use a few different interpolation color spaces.
         // For example, this is a pastel rainbow gradient via in="oklch longer hue".
         //
-        active-gradient from="#e5989b" to="#ffb4a2" angle=45 relative-to="workspace-view" in="oklch longer hue"
+        // active-gradient from="#e5989b" to="#ffb4a2" angle=45 relative-to="workspace-view" in="oklch longer hue"
 
-        inactive-gradient from="#505050" to="#808080" angle=45 relative-to="workspace-view"
+        // inactive-gradient from="#505050" to="#808080" angle=45 relative-to="workspace-view"
     }
 
     // You can enable drop shadows for windows.
@@ -251,7 +251,7 @@ layout {
         offset x=0 y=5
 
         // You can also change the shadow color and opacity.
-        color "#a3987c"
+        color "#9F8C8E"
 
         // inactive-color "#00000000"
     }
