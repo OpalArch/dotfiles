@@ -1,6 +1,6 @@
 # Material You colors
 
-background-color={{colors.tertiary.default.hex}}dd
+background-color={{colors.tertiary.default.hex}}ee
 text-color={{colors.on_tertiary.default.hex}}
 border-color={{colors.tertiary_container.default.hex}}
 progress-color=source {{colors.tertiary.default.hex}}
