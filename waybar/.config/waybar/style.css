@@ -1,4 +1,4 @@
-/*import "colors.css";*/
+@import "matugen-colors.css";
 
 * {
     font-family: monospace;
@@ -8,9 +8,9 @@
 }
 
 window#waybar {
-    background-color: rgba(114, 51, 63, 0.2);
-    color: #ffd9dd;
-    border: 2px solid #ffd9dd;
+    background-color: @bg;
+    color: @color;
+    border: 2px solid @border;
     border-top: none;
     border-radius: 0px 0px 16px 16px;
     padding-left: 16px;
@@ -52,10 +52,10 @@ window#waybar {
 #battery {
     font-weight: 900;
     animation-name: blink;
-    animation-duration: 0.7s;
-    animation-timing-function: steps(12);
+    animation-duration: 1.5s;
+    animation-timing-function: steps(2);
     animation-iteration-count: infinite;
-    animation-direction: alternate;
+    /* animation-direction: alternate; */
 }
 
 #battery.charging {
@@ -64,7 +64,7 @@ window#waybar {
 }
 
 @keyframes blink {
-    to {
-        color: transparent;
+    50% {
+        opacity: 0;
     }
 }

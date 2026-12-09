@@ -3,7 +3,7 @@
   "height": 34,
   "margin": "0 6 0 6",
   "spacing": 12,
-  "blur": true,
+  // "blur": true,
   // "exclusive": false,
   // "passthrough": true,
   "reload_style_on_change": true,
@@ -71,7 +71,8 @@
   "battery": {
     "format": " ✗",
     "format-charging": "",
-    "tooltip-format": "Battery: {capacity}%",
+    "tooltip-format": "[NOT CHARGING] Battery: {capacity}%",
+    "tooltip-format-charging": "Battery: {capacity}%",
     "interval": 3,
   },
 }
