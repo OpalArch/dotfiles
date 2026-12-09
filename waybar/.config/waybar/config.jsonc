@@ -71,8 +71,8 @@
   "battery": {
     "format": " ✗",
     "format-charging": "",
-    "tooltip-format": "[NOT CHARGING] Battery: {capacity}%",
-    "tooltip-format-charging": "Battery: {capacity}%",
+    "tooltip-format": "[NOT CHARGING] {capacity}%",
+    "tooltip-format-charging": "[CHARGING] {capacity}%",
     "interval": 3,
   },
 }
