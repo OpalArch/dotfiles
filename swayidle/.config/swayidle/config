@@ -1,0 +1,5 @@
+timeout 120 'brightnessctl -s && brightnessctl set $(( $(brightnessctl get) / 2 ))' resume 'brightnessctl -r'
+
+timeout 300 'niri msg action power-off-monitors && swaylock -f'
+
+timeout 600 'systemctl suspend'

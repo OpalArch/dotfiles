@@ -317,6 +317,8 @@ layer-rule {
     }
 }
 
+spawn-at-startup "swayidle"
+
 hotkey-overlay {
     // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
     // skip-at-startup
