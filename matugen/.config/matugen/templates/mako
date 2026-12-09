@@ -14,4 +14,7 @@ on-notify=none
 on-notify=none
 
 [urgency=high]
-border-color={{colors.error_container.default.hex}}
+background-color={{colors.secondary.default.hex}}ee
+text-color={{colors.on_secondary.default.hex}}
+border-color={{colors.secondary_container.default.hex}}
+progress-color=source {{colors.secondary.default.hex}}

@@ -1,10 +1,14 @@
 include=~/.config/mako/matugen-colors
 
 default-timeout=15000
+anchor=top-left
+format=<span size="xx-small"><i>[%a]</i></span> <b><big>%s</big></b>\n%b
 
 # STYLE
-font=monospace
+width=400
 height=200
-padding=16
+padding=12
 border-size=4
 border-radius=24
+max-icon-size=72
+icon-border-radius=12
