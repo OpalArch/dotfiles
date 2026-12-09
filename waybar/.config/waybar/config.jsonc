@@ -9,7 +9,7 @@
   "reload_style_on_change": true,
   "modules-left": ["cpu", "memory", "temperature", "power-profiles-daemon"],
   "modules-center": ["clock"],
-  "modules-right": ["backlight", "wireplumber", "network", "battery"],
+  "modules-right": ["idle_inhibitor", "backlight", "wireplumber", "network", "battery"],
   "cpu": {
     "format": "{usage}% ",
     "interval": 2,
@@ -42,6 +42,15 @@
     "tooltip-format": "<tt>{calendar}</tt>",
   },
 
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "󰒳",
+      "deactivated": "󰒲",
+    },
+    "tooltip-format-activated": "Sleep disabled",
+    "tooltip-format-deactivated": "Sleep enabled",
+  },
   "backlight": {
     "format": "{percent}% {icon}",
     "format-icons": ["", "", "", "", "", "", "", "", ""],
