@@ -1,4 +1,6 @@
 ignore-empty-password
+show-failed-attempts
+
 disable-caps-lock-text
 indicator-caps-lock
 image=~/Pictures/desktop/lockscreen.png
