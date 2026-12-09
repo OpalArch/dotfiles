@@ -1,0 +1,9 @@
+ignore-empty-password
+disable-caps-lock-text
+indicator-caps-lock
+image=~/Pictures/desktop/lockscreen.png
+font=monospace
+font-size=56
+indicator-radius=200
+indicator-thickness=60
+line-uses-inside

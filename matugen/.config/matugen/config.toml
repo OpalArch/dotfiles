@@ -20,6 +20,11 @@ output_path = "~/.config/niri/matugen-colors.kdl"
 input_path = "~/.config/matugen/templates/starship-colors.toml"
 output_path = "~/.config/starship.toml"
 
+[templates.swaylock]
+input_path = "~/.config/matugen/templates/swaylock-colors"
+output_path = "~/.config/swaylock/matugen-colors"
+post_hook = "cat ~/.config/swaylock/base_config > ~/.config/swaylock/config && cat ~/.config/swaylock/matugen-colors >> ~/.config/swaylock/config"
+
 [templates.tmux]
 input_path = "~/.config/matugen/templates/tmux-colors.conf"
 output_path = "~/.config/tmux/matugen-colors.conf"
