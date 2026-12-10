@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+dimPercent=89
+dimSteps=15
+sleepDuration=0.01
+onePercent=192
+
+brightnessctl -s
+for (( i = 0; i < $dimSteps; i++ )) do
+    brightnessctl set $(( $(brightnessctl get) * $dimPercent / 100 )) --min-value=$onePercent
+    sleep $sleepDuration
+done

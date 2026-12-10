@@ -1,7 +1,5 @@
-timeout 82 'brightnessctl -s && brightnessctl set $(( $(brightnessctl get) / 2 ))' resume 'brightnessctl -r'
+timeout 60 'swayidle-dim' resume 'pkill -f "[s]wayidle-dim"; brightnessctl -r'
 
-timeout 84 'brightnessctl set $(( $(brightnessctl get) / 2 ))'
-
-timeout 90 'niri msg action power-off-monitors && swaylock -f'
+timeout 120 'niri msg action power-off-monitors && swaylock -f'
 
 timeout 300 'systemctl suspend'
