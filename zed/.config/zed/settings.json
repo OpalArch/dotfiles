@@ -7,6 +7,11 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "markdown_preview": {
+    "font_family": "Inter",
+  },
+  "ui_font_family": "Inter",
+  "buffer_font_family": "Maple Mono NF",
   "icon_theme": "Soft Charmed Icons",
   "edit_predictions": {
     "button": false,
