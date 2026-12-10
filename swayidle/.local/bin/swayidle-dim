@@ -1,12 +1,21 @@
 #!/usr/bin/env bash
 
-dimPercent=89
-dimSteps=15
-sleepDuration=0.01
+# var
+dimPercent=25
+dimSteps=20
+durationSec=1
+
+# const
 onePercent=192
 
+# derived
+sleepDuration=$(echo "scale=4; $durationSec / $dimSteps" | bc)
+current=$(brightnessctl get)
+targetDim=$(( current * dimPercent / 100 ))
+diffPerStep=$(( (current - targetDim) / dimSteps))
+
 brightnessctl -s
-for (( i = 0; i < $dimSteps; i++ )) do
-    brightnessctl set $(( $(brightnessctl get) * $dimPercent / 100 )) --min-value=$onePercent
-    sleep $sleepDuration
+for (( i = 0; i < dimSteps; i++ )) do
+    brightnessctl set $diffPerStep- --min-value=$onePercent --quiet
+    sleep "$sleepDuration"
 done
