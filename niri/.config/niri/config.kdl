@@ -318,9 +318,11 @@ layer-rule {
 
 spawn-at-startup "swayidle"
 
+spawn-sh-at-startup "wlsunset -s 18:00 -S 06:00"
+
 hotkey-overlay {
     // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
-    // skip-at-startup
+    skip-at-startup
 }
 
 // Uncomment this line to ask the clients to omit their client-side decorations if possible.
