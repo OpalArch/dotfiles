@@ -50,6 +50,7 @@
     },
     "tooltip-format-activated": "Sleep disabled",
     "tooltip-format-deactivated": "Sleep enabled",
+    "signal": 1,
   },
   "backlight": {
     "format": "{percent}% {icon}",
