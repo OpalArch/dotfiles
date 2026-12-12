@@ -1,0 +1,5 @@
+@import "matugen-colors.css";
+
+.lightdm-gtk-greeter {
+    color: @color;
+}
