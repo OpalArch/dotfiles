@@ -2,5 +2,5 @@
 
 [templates.lightdm-gtk-greeter]
 input_path = "~/.config/matugen/templates/lightdm-gtk-greeter-colors.css"
-output_path = "/tmp/lightdm-gtk-greeter/matugen-colors.css"
+output_path = "/tmp/lightdm-gtk-greeter-theme/matugen-colors.css"
 post_hook = "update-lightdm-gtk-greeter"

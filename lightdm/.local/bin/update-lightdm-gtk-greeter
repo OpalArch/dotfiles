@@ -2,4 +2,4 @@
 
 sudo cp lightdm/etc/lightdm/lightdm-gtk-greeter.conf.d/local.conf /etc/lightdm/lightdm-gtk-greeter.conf.d/local.conf
 sudo cp lightdm/usr/share/themes/lighdm-gtk-greeter-theme/gtk-3.0/gtk.css /usr/share/themes/lightdm-gtk-greeter-theme/gtk-3.0/gtk.css
-sudo cp /tmp/lightdm-gtk-greeter/matugen-colors.css /usr/share/themes/lightdm-gtk-greeter-theme/gtk-3.0/matugen-colors.css
+sudo cp /tmp/lightdm-gtk-greeter-theme/matugen-colors.css /usr/share/themes/lightdm-gtk-greeter-theme/gtk-3.0/matugen-colors.css

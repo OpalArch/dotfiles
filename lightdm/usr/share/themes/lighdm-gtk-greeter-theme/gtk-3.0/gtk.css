@@ -3,3 +3,12 @@
 .lightdm-gtk-greeter {
     color: @color;
 }
+
+#panel_window {
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+#login_window {
+    background-color: @bg;
+}
