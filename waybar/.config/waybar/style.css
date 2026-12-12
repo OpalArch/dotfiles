@@ -9,7 +9,7 @@
 
 window#waybar {
     background-color: @bg;
-    /*color: @color;*/
+    color: @color;
     border: 2px solid @border;
     border-top: none;
     border-radius: 0px 0px 16px 16px;
@@ -38,8 +38,8 @@ window#waybar {
 
 tooltip {
     background: @tooltip-bg;
-    border: none;
-    border-radius: 36px;
+    border: 1px solid @tooltip-border;
+    border-radius: 20px;
 }
 
 tooltip label {
