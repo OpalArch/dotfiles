@@ -39,7 +39,18 @@
 
   "clock": {
     "format": "{:%a  %b %d  %I:%M %p}",
-    "tooltip-format": "<tt>{calendar}</tt>",
+    "tooltip-format": "<tt><big>{calendar}</big></tt>",
+    "calendar": {
+      "mode-mon-col": 3,
+      "format": {
+        "today": "<u>{}</u>",
+      },
+    },
+    "actions": {
+      "on-click-right": "mode",
+      "on-scroll-up": "shift_down",
+      "on-scroll-down": "shift_up",
+    },
   },
 
   "idle_inhibitor": {

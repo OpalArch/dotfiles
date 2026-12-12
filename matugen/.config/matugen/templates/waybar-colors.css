@@ -1,3 +1,7 @@
 @define-color bg {{colors.on_primary_fixed.default.rgba | set_alpha: 0.2}};
 @define-color color {{colors.primary_fixed.default.hex}};
 @define-color border {{colors.primary_fixed_dim.default.hex}};
+@define-color tooltip-bg {{colors.secondary.default.rgba | set_alpha: 0.9}};
+@define-color tooltip-border {{colors.on_secondary.default.hex}};
+@define-color tooltip-color
+{{colors.on_secondary.default.hex}};
