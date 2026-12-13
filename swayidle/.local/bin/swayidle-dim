@@ -14,7 +14,7 @@ current=$(brightnessctl get)
 targetDim=$(( current * dimPercent / 100 ))
 diffPerStep=$(( (current - targetDim) / dimSteps))
 
-brightnessctl -s
+brightnessctl --save
 for (( i = 0; i < dimSteps; i++ )) do
     brightnessctl set $diffPerStep- --min-value=$onePercent --quiet
     sleep "$sleepDuration"
