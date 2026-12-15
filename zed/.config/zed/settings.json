@@ -68,7 +68,7 @@
     "anthropic_retention": false,
   },
   "minimap": {
-    "show": "always",
+    "show": "never"
   },
   "autosave": "on_window_change",
   /*
