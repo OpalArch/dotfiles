@@ -24,9 +24,7 @@ while (( $# > 1 )); do
 done
 
 case "$mode" in
-    start)
-        notify-send --app-name="wf-recorder" "Screencasting started"
-        ;;
+    start) ;;
     stop)
         if pkill --signal=SIGINT "wf-recorder"; then
             notify-send --app-name="wf-recorder" "Screencasting stopped"
