@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# --mode/-m : start | stop
+# --area/-a : region | screen (window TBA)
+
+mode=""
+area=""
+filename=~/"Videos/Screencasts/Screencast from $(date "+%Y-%m-%d %H-%M-%S").mp4"
+
+while (( $# > 1 )); do
+    case "$1" in
+        --mode|-m)
+            mode="$2"
+            shift 2
+            ;;
+        --area|-a)
+            area="$2"
+            shift 2
+            ;;
+        *)
+            echo "Error: unknown flag $1"
+            exit 1
+            ;;
+    esac
+done
+
+case "$mode" in
+    start)
+        notify-send --app-name="wf-recorder" "Screencasting started"
+        ;;
+    stop)
+        if pkill --signal=SIGINT "wf-recorder"; then
+            notify-send --app-name="wf-recorder" "Screencasting stopped"
+        fi
+        exit 0
+        ;;
+    *)
+        echo "Error: unknown mode $mode"
+        exit 1
+        ;;
+esac
+
+case "$area" in
+    region)
+        geometry=$(slurp) || exit 0
+        wf-recorder --file="$filename" --geometry=$geometry
+        ;;
+    screen)
+        wf-recorder --file="$filename"
+        ;;
+    *)
+        echo "Error: unknown area $area"
+        exit 1
+        ;;
+esac

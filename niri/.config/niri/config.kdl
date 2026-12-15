@@ -666,6 +666,10 @@ binds {
     Ctrl+Print hotkey-overlay-title="Screenshot screen" { screenshot-screen; }
     Alt+Print hotkey-overlay-title="Screenshot windows" { screenshot-window; }
 
+    Mod+Print hotkey-overlay-title="Screencast" { spawn "screencast" "--mode" "start" "--area" "region"; }
+    Mod+Ctrl+Print hotkey-overlay-title="Screencast screen" { spawn "screencast" "--mode" "start" "--area" "screen"; }
+    Mod+Shift+Print hotkey-overlay-title="Stop screencast" { spawn "screencast" "--mode" "stop"; }
+
     // Applications such as remote-desktop clients and software KVM switches may
     // request that niri stops processing the keyboard shortcuts defined here
     // so they may, for example, forward the key presses as-is to a remote machine.

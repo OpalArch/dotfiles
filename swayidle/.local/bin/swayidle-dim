@@ -16,6 +16,6 @@ diffPerStep=$(( (current - targetDim) / dimSteps))
 
 brightnessctl --save
 for (( i = 0; i < dimSteps; i++ )) do
-    brightnessctl set $diffPerStep- --min-value=$onePercent --quiet
+    brightnessctl set ${diffPerStep}- --min-value="$onePercent" --quiet
     sleep "$sleepDuration"
 done
