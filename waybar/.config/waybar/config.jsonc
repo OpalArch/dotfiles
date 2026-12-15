@@ -16,6 +16,8 @@
   },
   "memory": {
     "format": "{}% ",
+    "tooltip-format": "{used:4.1f} / {total:4.1f} GiB used\n{swapUsed:4.1f} / {swapTotal:4.1f} GiB swap",
+    "unit": "GiB",
     "interval": 2,
   },
   "power-profiles-daemon": {
