@@ -29,3 +29,11 @@ export SUDO_EDITOR=nano
 alias ls="eza --icons --group-directories-first"
 
 eval "$(starship init bash)"
+
+# pnpm
+export PNPM_HOME=~/".local/share/pnpm"
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
