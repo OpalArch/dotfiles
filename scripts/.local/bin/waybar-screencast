@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+isScreencasting="/tmp/isScreencasting"
+
+if [ -e "$isScreencasting" ]; then
+    jq --null-input --compact-output '{
+        "text": "REC",
+        "tooltip": "Recording in progress"
+    }'
+else
+    printf ""
+fi

@@ -9,7 +9,7 @@
   "reload_style_on_change": true,
   "modules-left": ["cpu", "memory", "temperature", "power-profiles-daemon"],
   "modules-center": ["clock"],
-  "modules-right": ["idle_inhibitor", "backlight", "wireplumber", "network", "battery"],
+  "modules-right": ["idle_inhibitor", "backlight", "wireplumber", "custom/screencast", "network", "battery"],
   "cpu": {
     "format": "{usage}% ",
     "interval": 2,
@@ -83,6 +83,13 @@
     "format-muted": " ✗",
     "tooltip-format": "Audio",
     "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+  },
+  "custom/screencast": {
+    "exec": "waybar-screencast",
+    "tooltip-format": "{tooltip}",
+    "on-click": "screencast --mode stop",
+    "return-type": "json",
+    "signal": 2,
   },
   "network": {
     "format-wifi": "",

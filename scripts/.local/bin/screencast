@@ -5,6 +5,7 @@
 mode=""
 area=""
 filename=~/"Videos/Screencasts/Screencast from $(date "+%Y-%m-%d %H-%M-%S").mp4"
+isScreencasting="/tmp/isScreencasting"
 
 while (( $# > 1 )); do
     case "$1" in
@@ -27,7 +28,8 @@ case "$mode" in
     start) ;;
     stop)
         if pkill --signal=SIGINT "wf-recorder"; then
-            notify-send --app-name="wf-recorder" "Screencasting stopped"
+            rm "$isScreencasting"
+            pkill --signal=SIGRTMIN+2 "waybar"
         fi
         exit 0
         ;;
@@ -40,10 +42,14 @@ esac
 case "$area" in
     region)
         geometry=$(slurp) || exit 0
-        wf-recorder --file="$filename" --geometry="$geometry"
+        wf-recorder --file="$filename" --geometry="$geometry" &
+        touch "$isScreencasting"
+        pkill --signal=SIGRTMIN+2 "waybar"
         ;;
     screen)
-        wf-recorder --file="$filename"
+        wf-recorder --file="$filename" &
+        touch "$isScreencasting"
+        pkill --signal=SIGRTMIN+2 "waybar"
         ;;
     *)
         echo "Error: unknown area $area"
