@@ -40,7 +40,7 @@ esac
 case "$area" in
     region)
         geometry=$(slurp) || exit 0
-        wf-recorder --file="$filename" --geometry=$geometry
+        wf-recorder --file="$filename" --geometry="$geometry"
         ;;
     screen)
         wf-recorder --file="$filename"
