@@ -1,0 +1,4 @@
+bg_color="{{colors.primary.default.hex_alpha | set_alpha: 0.2}}"
+border_color="{{colors.inverse_primary.default.hex_alpha | set_alpha: 0.9}}"
+selection_color="{{colors.on_primary.default.hex_alpha | set_alpha: 0.1}}"
+predefined_color="{{colors.on_primary.default.hex_alpha | set_alpha: 0.4}}"

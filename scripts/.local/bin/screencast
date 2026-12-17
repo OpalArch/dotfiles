@@ -2,10 +2,16 @@
 # --mode/-m : start | stop
 # --area/-a : region | screen (window TBA)
 
+source "matugen-colors-slurp"
+
 mode=""
 area=""
 filename=~/"Videos/Screencasts/Screencast from $(date "+%Y-%m-%d %H-%M-%S").mp4"
 isScreencasting="/tmp/isScreencasting"
+
+getRegion() {
+    slurp -b "$bg_color" -c "$border_color" -s "$selection_color" -B "$predefined_color"
+}
 
 while (( $# > 1 )); do
     case "$1" in
@@ -41,7 +47,7 @@ esac
 
 case "$area" in
     region)
-        geometry=$(slurp) || exit 0
+        geometry=$(getRegion) || exit 0
         wf-recorder --file="$filename" --geometry="$geometry" &
         touch "$isScreencasting"
         pkill --signal=SIGRTMIN+2 "waybar"
