@@ -24,16 +24,20 @@ if [ -d ~/.bashrc.d ]; then
 fi
 unset rc
 
-export SUDO_EDITOR=nano
+### userspace
+
+export SUDO_EDITOR="zeditor --wait"
 
 alias ls="eza --icons --group-directories-first"
 
 eval "$(starship init bash)"
 
 # pnpm
-export PNPM_HOME=~/".local/share/pnpm"
+export PNPM_HOME="$HOME/.local/share/pnpm"
 case ":$PATH:" in
   ":$PNPM_HOME/bin:"*) ;;
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 # pnpm end
+
+export PATH="$HOME/.cargo/bin:$PATH"
