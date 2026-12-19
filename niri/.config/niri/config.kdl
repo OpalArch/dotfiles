@@ -21,7 +21,7 @@ input {
             // localectl set-x11-keymap.
         }
 
-        repeat-delay 250
+        repeat-delay 200
 
         // Enable numlock on startup, omitting this setting disables it.
         // numlock
