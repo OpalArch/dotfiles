@@ -9,7 +9,7 @@
   "reload_style_on_change": true,
   "modules-left": ["cpu", "memory", "temperature", "power-profiles-daemon"],
   "modules-center": ["clock"],
-  "modules-right": ["custom/idle-lock", "backlight", "wireplumber", "custom/screencast", "network", "battery"],
+  "modules-right": ["custom/swayidle", "backlight", "wireplumber", "custom/screencast", "network", "battery"],
   "cpu": {
     "format": "{usage}% ",
     "interval": 2,
@@ -55,10 +55,10 @@
     },
   },
 
-  "custom/idle-lock": {
-    "exec": "waybar-idle-lock",
-    // "tooltip-format": "{tooltip}",
-    "on-click": "idle-lock",
+  "custom/swayidle": {
+    "exec": "waybar-swayidle",
+    "exec-on-event": false,
+    "on-click": "pkill --signal=SIGRTMIN+1 waybar",
     "return-type": "json",
     "signal": 1,
   },
@@ -83,7 +83,7 @@
   },
   "custom/screencast": {
     "exec": "waybar-screencast",
-    "tooltip-format": "{tooltip}",
+    "exec-on-event": false,
     "on-click": "screencast --mode stop",
     "return-type": "json",
     "signal": 2,
