@@ -318,7 +318,7 @@ layer-rule {
     }
 }
 
-spawn-at-startup "swayidle"
+spawn-sh-at-startup "idle-lock"
 
 spawn-sh-at-startup "wlsunset -s 18:00 -S 06:00"
 
@@ -476,7 +476,7 @@ binds {
     XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "+10%"; }
     XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--min-value=192" "--class=backlight" "set" "10%-"; }
 
-    Mod+F1 hotkey-overlay-title="Toggle idle inhibitor" { spawn-sh "pkill -SIGRTMIN+1 -x waybar"; }
+    Mod+F1 hotkey-overlay-title="Toggle idle lock" { spawn "idle-lock"; }
 
     // Open/close the Overview: a zoomed-out view of workspaces and windows.
     // You can also move the mouse into the top-left hot corner,
