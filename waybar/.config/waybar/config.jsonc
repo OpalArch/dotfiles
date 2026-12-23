@@ -58,7 +58,7 @@
   "custom/swayidle": {
     "exec": "waybar-swayidle",
     "exec-on-event": false,
-    "on-click": "pkill --signal=SIGRTMIN+1 waybar",
+    "on-click": "swayidle",
     "return-type": "json",
     "signal": 1,
   },

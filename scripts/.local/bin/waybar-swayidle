@@ -1,13 +1,11 @@
 #!/usr/bin/env bash
 
-if ! pgrep --exact swayidle --quiet; then
-    swayidle &> /dev/null & disown
+if pgrep --exact swayidle --quiet; then
     jq --null-input --compact-output '{
         "text": "󰒲",
         "tooltip": "Swayidle is active"
     }'
 else
-    pkill swayidle
     jq --null-input --compact-output '{
         "text": "󰒳",
         "tooltip": "Swayidle is inactive"

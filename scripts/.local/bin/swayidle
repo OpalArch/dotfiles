@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+if ! pgrep --exact swayidle --quiet; then
+    (/usr/bin/swayidle &> /dev/null) & disown
+else
+    pkill swayidle
+fi
+
+pkill --signal=SIGRTMIN+1 waybar

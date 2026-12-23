@@ -476,7 +476,7 @@ binds {
     XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "+10%"; }
     XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--min-value=192" "--class=backlight" "set" "10%-"; }
 
-    Mod+F1 hotkey-overlay-title="Toggle swayidle" { spawn-sh "pkill --signal=SIGRTMIN+1 waybar"; }
+    Mod+F1 hotkey-overlay-title="Toggle swayidle" { spawn "swayidle"; }
 
     // Open/close the Overview: a zoomed-out view of workspaces and windows.
     // You can also move the mouse into the top-left hot corner,
