@@ -1,5 +1,5 @@
-timeout 60 'swayidle-dim' resume 'pkill --full "[s]wayidle-dim"; brightnessctl --restore'
+timeout 120 'swayidle-dim' resume 'pkill --full "[s]wayidle-dim"; brightnessctl --restore'
 
-timeout 120 'niri msg action power-off-monitors && swaylock --daemonize'
+timeout 150 'niri msg action power-off-monitors && swaylock --daemonize'
 
 timeout 300 'systemctl suspend'
