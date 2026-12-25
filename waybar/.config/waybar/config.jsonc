@@ -9,7 +9,15 @@
   "reload_style_on_change": true,
   "modules-left": ["cpu", "memory", "temperature", "power-profiles-daemon"],
   "modules-center": ["clock"],
-  "modules-right": ["custom/swayidle", "backlight", "wireplumber", "custom/screencast", "network", "battery"],
+  "modules-right": [
+    "custom/swayidle",
+    "custom/pomodoro",
+    "backlight",
+    "wireplumber",
+    "custom/screencast",
+    "network",
+    "battery",
+  ],
   "cpu": {
     "format": "{usage}% ",
     "interval": 2,
@@ -61,6 +69,12 @@
     "on-click": "swayidle",
     "return-type": "json",
     "signal": 1,
+  },
+  "custom/pomodoro": {
+    "exec": "waybar-pomodoro",
+    "exec-on-event": false,
+    "return-type": "json",
+    "interval": 1,
   },
   "backlight": {
     "format": "{percent}% {icon}",
